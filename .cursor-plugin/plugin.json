@@ -1,0 +1,13 @@
+{
+  "name": "breckenwander-travel",
+  "displayName": "BreckenWander Travel",
+  "version": "0.2.0",
+  "description": "Keyless MCP connector to search flights, hotels & experiences at all-in prices (every mandatory tax and fee included), then book on breckenwander.com. Read-only.",
+  "author": {
+    "name": "BreckenWander, Inc.",
+    "email": "support@breckenwander.com"
+  },
+  "license": "MIT",
+  "keywords": ["mcp", "travel", "flights", "hotels", "activities", "remote", "keyless"],
+  "logo": "icon.png"
+}

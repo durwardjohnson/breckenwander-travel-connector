@@ -10,6 +10,11 @@
 # `mcp-remote`, which bridges the hosted endpoint to a local stdio MCP server —
 # so introspection (initialize / tools/list) reaches the live hosted server and
 # returns its real tools. No API key is needed; the server is keyless.
+#
+# 2026-09-06: bumped mcp-remote 0.1.38 -> 0.8.3. The old pin predates the current
+# Streamable HTTP endpoint; 0.8.3 was verified end-to-end against the live server
+# (initialize + tools/list -> search_flights, search_hotels, search_experiences,
+# build_trip in ~13 s) using the official MCP client over stdio.
 FROM node:20-slim
-RUN npm install -g mcp-remote@0.1.38
+RUN npm install -g mcp-remote@0.8.3
 ENTRYPOINT ["mcp-remote", "https://mcp.breckenwander.com/mcp"]
